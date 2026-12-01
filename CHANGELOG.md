@@ -1,3 +1,10 @@
+## 0.6.2
+
+### Maintenance
+- Updated `golang.org/x/net` to 0.63.0.
+- Updated `golang.org/x/crypto` to 0.59.0, `golang.org/x/sys` to 0.50.0, `golang.org/x/term` to 0.48.0, `golang.org/x/text` to 0.44.0.
+- Updated Go to 1.27.4.
+
 ## 0.6.1
 
 ### Maintenance
